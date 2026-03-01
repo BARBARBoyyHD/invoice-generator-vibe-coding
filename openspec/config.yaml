@@ -1,0 +1,117 @@
+schema: spec-driven
+
+# Project context
+# This is shown to AI when creating artifacts.
+# Add your tech stack, conventions, style guides, domain knowledge, etc.
+context: |
+  ## Project Overview
+  Invoice Generator App - A freelancer invoice management platform
+  Target users: Freelancers and small business owners
+  Business model: One-time purchase license (Free, Pro $49, Business $99)
+  
+  ## Tech Stack
+  - Framework: Next.js 15 (App Router, Server Components, Server Actions)
+  - Language: TypeScript 5.x (strict mode)
+  - Styling: Tailwind CSS 4.x
+  - UI Components: shadcn/ui (2026 version, latest)
+  - State Management: Zustand 5.x (for forms and global state)
+  - Validation: Zod 3.x (schema validation)
+  - Forms: React Hook Form 8.x (integrated with Zustand)
+  - Charts: Recharts 2.x (dashboard analytics)
+  - Backend: Supabase (PostgreSQL 15, Auth, Storage, Realtime)
+  - Database: PostgreSQL with Row Level Security (RLS)
+  - Hosting: Vercel (serverless, edge network)
+  - Package Manager: pnpm
+  
+  ## Design System (from Google Stitch)
+  - Theme: Dark theme (indigo/blue gradient backgrounds)
+  - Primary Color: Blue (#2b8cee)
+  - Font: Inter
+  - Border Radius: 8px (ROUND_EIGHT)
+  - Layout: Sidebar navigation (left side)
+  - Style: Card-based layouts, clean, modern, professional
+  - Reference: All designs follow Stitch patterns (see docs/design/stitch-assets/)
+  
+  ## Architecture Principles
+  - DRY (Don't Repeat Yourself): Extract common logic into reusable components, hooks, utilities
+  - Single Responsibility: Each component/hook/function does one thing well
+  - Type Safety: TypeScript throughout, Zod for validation
+  - Server-First: Maximize Server Components, minimize client bundle
+  - Centralized State: Zustand for all form state and global state
+  - Security-First: RLS at database level, authentication required for all routes
+  
+  ## API Conventions
+  - Route pattern: /api/v1/admin/{resource}/{action}/{id}
+  - Methods: GET (list), POST (create), GET/:id (one), PUT/:id (update), DELETE/:id/delete (soft delete)
+  - Response format: { success: boolean, data?: T, error?: { code, message, details }, meta?: {} }
+  - All API routes use base-handler.ts for DRY error handling and auth checks
+  
+  ## Component Structure
+  - UI Components: src/components/ui/ (shadcn/ui, 40+ reusable components)
+  - Form Components: src/components/forms/ (reusable form patterns)
+  - Shared Components: src/components/shared/ (DataTable, Pagination, etc.)
+  - Layout: src/components/layout/ (Sidebar, Navbar, Header)
+  
+  ## State Management (Zustand)
+  - Stores location: src/stores/
+  - Pattern: create() with persist() middleware for localStorage
+  - Stores: auth-store, invoice-store, invoice-form-store, client-store, dashboard-store, ui-store
+  - All form state managed by Zustand + React Hook Form
+  
+  ## Database Schema
+  - Tables: users, clients, invoices, transactions, receipts, audit_logs
+  - All tables have RLS policies (users can only access their own data)
+  - Triggers for auto-calculating invoice totals
+  - Views for dashboard analytics (dashboard_revenue, monthly_revenue, top_clients)
+  
+  ## Security Requirements
+  - Row Level Security (RLS) on all database tables
+  - Authentication required for all routes (except public invoice view)
+  - Rate limiting: 10 login attempts/hour/IP
+  - File upload validation: MIME type, size (max 5MB), virus scan
+  - Audit logging for all user actions
+  - JWT tokens stored in HTTP-only cookies
+  
+  ## Development Standards
+  - Code style: ESLint + Prettier (Next.js recommended config)
+  - Testing: Playwright (E2E), Jest (unit tests)
+  - Git: Conventional commits, feature branches
+  - CI/CD: GitHub Actions (lint, type-check, test, deploy to Vercel)
+  
+  ## Project Documentation
+  - BRD: docs/projects/01/01-business-requirements.md
+  - PEP: docs/projects/01/02-project-execution-plan.md
+  - ITA: docs/projects/01/03-implementation-and-technical-architecture.md
+  - Design Assets: docs/design/stitch-assets/
+  
+  ## Key Features (MVP)
+  1. Authentication (Email/Password via Supabase Auth - NO Google OAuth)
+  2. Dashboard (Revenue metrics, charts, recent activity)
+  3. Invoice Management (Create, Edit, Delete, PDF generation)
+  4. Client Management (CRUD, auto-fill in invoices)
+  5. Transaction History (List, filter, search)
+  6. Payment Proof Upload (Screenshots, bank transfer proof)
+
+# Per-artifact rules
+rules:
+  proposal:
+    - Always reference Stitch design patterns for UI components
+    - Include security considerations (RLS, auth, validation)
+    - Specify which Zustand store will manage state
+    - Reference existing shadcn/ui components before creating new ones
+  
+  tasks:
+    - Break tasks into implementable chunks (max 4 hours each)
+    - Each task should specify: component/hook/store/file location
+    - Include testing requirements for each task
+    - Reference specific Stitch screen IDs when applicable
+  
+  implementation:
+    - Follow DRY principle - reuse existing components and utilities
+    - Use Zustand for all form state management
+    - Implement Server Components by default, Client Components only when needed
+    - All API routes must use base-handler.ts pattern
+    - All database queries must respect RLS policies
+    - Validate all inputs with Zod schemas
+    - Type all functions and components with TypeScript
+

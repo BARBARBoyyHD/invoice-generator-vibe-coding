@@ -1,0 +1,31 @@
+{
+  "screenshot": {
+    "name": "projects/227881178959702213/files/f57385c7506440a2994d48f2b9eaa442",
+    "downloadUrl": "https://lh3.googleusercontent.com/aida/AOfcidX7O_GF3qgVlHQ9zU9uqN1m4qJ-n_2YoYMZ0B0L7gaMg0Ski0CfjUZRUZgwt1Dikf-Iw_B0YDrqPe930OQW5KOOkXTxMevjrLS3yzEQgTERID4hPTouGEASdtToCfewDL4en0NaRNbg6lCTkpIgWy7EV3hni8uz2A5IanPl-C3gPKjZ78SyPLqxG_W71UFElKOWGT_3ZhNhxBvvcjaq8G_EahlqP-bb2QvnQaPAXRlo-52MdZZSVC7c9A"
+  },
+  "htmlCode": {
+    "name": "projects/227881178959702213/files/3308749a9a9345e4bd9a5f21eedc4109",
+    "downloadUrl": "https://contribution.usercontent.google.com/download?c=CgthaWRhX2NvZGVmeBJ6Eh1hcHBfY29tcGFuaW9uX2dlbmVyYXRlZF9maWxlcxpZCiVodG1sX2Y4ZjQ5NGM2NTBlMjRiZDU4NTQzMDM2ZDVjZDE4NDI0EgsSBxD68qm3mwcYAZIBIgoKcHJvamVjdF9pZBIUQhIyMjc4ODExNzg5NTk3MDIyMTM&filename=&opi=89354086",
+    "mimeType": "text/html"
+  },
+  "id": "2ae16630e9ba489a990f975c9c2bd4c3",
+  "generatedBy": "figaro_agent",
+  "width": "2560",
+  "height": "2048",
+  "title": "Dashboard Overview",
+  "prompt": "Title: Dashboard Overview\nContext: A sleek and modern desktop invoice generator application for freelancers and small businesses.\nDescription of the screen: A comprehensive dashboard for an invoice generator. The layout includes a sidebar navigation (Dashboard, Invoices, Clients, Reports, Settings). The main area shows high-level stats cards at the top (Total Invoiced, Paid, Overdue). Below the stats, there is a 'Recent Activity' list and a sleek bar chart showing monthly revenue. A large, floating action button or primary button labeled '+ New Invoice' is clearly visible in the top right. The theme is light with soft gray accents and vibrant success/warning colors for status indicators.\nPlatform: web\nForm factor: desktop",
+  "name": "projects/227881178959702213/screens/2ae16630e9ba489a990f975c9c2bd4c3",
+  "theme": {
+    "colorMode": "DARK",
+    "font": "INTER",
+    "roundness": "ROUND_EIGHT",
+    "customColor": "#2b8cee",
+    "saturation": 3
+  },
+  "deviceType": "DESKTOP",
+  "screenType": "DESIGN",
+  "screenMetadata": {
+    "agentType": "PRO_AGENT",
+    "status": "COMPLETE"
+  }
+}

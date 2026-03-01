@@ -1,0 +1,31 @@
+{
+  "screenshot": {
+    "name": "projects/227881178959702213/files/bf1136f861bb415e93725e2a9a72d071",
+    "downloadUrl": "https://lh3.googleusercontent.com/aida/AOfcidUCHu6-Eyxefag0RcxjvgSsVtAXHBiVvrG4IUYe-LyYgU99rqP_DJuebDoeqWmxdrUdqv0VzUelN4jSv6WMWmkqR1rRal52NRQJkKFzmgQcl4x7cp2819BiJAyJM2HjgjJjClxjxG3WNtmbl9pv7fJvxYHMBvcHJb-LqoxRGW_LYE53QRMykiBAlw2ICQ4-m-7770Szo_6-fbPcNlZZWAEz8NPFQQaoVU4TyDfL59KZQklS3iBwLWf99w"
+  },
+  "htmlCode": {
+    "name": "projects/227881178959702213/files/a985d4aed90149979f0cc91dc956be13",
+    "downloadUrl": "https://contribution.usercontent.google.com/download?c=CgthaWRhX2NvZGVmeBJ6Eh1hcHBfY29tcGFuaW9uX2dlbmVyYXRlZF9maWxlcxpZCiVodG1sXzdiYmY5MzlhMmY4NDQxZjk4NTRiMWFiNzc4M2I5ZTBhEgsSBxD68qm3mwcYAZIBIgoKcHJvamVjdF9pZBIUQhIyMjc4ODExNzg5NTk3MDIyMTM&filename=&opi=89354086",
+    "mimeType": "text/html"
+  },
+  "id": "c2848d0499674ca984e93e47f7adb24a",
+  "generatedBy": "figaro_agent",
+  "width": "2560",
+  "height": "2048",
+  "title": "Login Screen",
+  "prompt": "Title: Login Screen\nContext: A sleek and modern desktop invoice generator application for freelancers and small businesses.\nDescription of the screen: A minimalist and modern login screen for an invoice generator app. It features a clean white background with a subtle geometric pattern. The login form is centered, containing fields for email and password, a 'Forgot Password' link, and a prominent 'Sign In' button in a deep indigo color. Social login options (Google, Apple) are displayed below the main button. The design uses plenty of whitespace and refined typography.\nPlatform: web\nForm factor: desktop",
+  "name": "projects/227881178959702213/screens/c2848d0499674ca984e93e47f7adb24a",
+  "theme": {
+    "colorMode": "DARK",
+    "font": "INTER",
+    "roundness": "ROUND_EIGHT",
+    "customColor": "#2b8cee",
+    "saturation": 3
+  },
+  "deviceType": "DESKTOP",
+  "screenType": "DESIGN",
+  "screenMetadata": {
+    "agentType": "PRO_AGENT",
+    "status": "COMPLETE"
+  }
+}

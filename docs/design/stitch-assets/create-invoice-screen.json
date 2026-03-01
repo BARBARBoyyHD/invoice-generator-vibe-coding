@@ -1,0 +1,31 @@
+{
+  "screenshot": {
+    "name": "projects/227881178959702213/files/b74cc6e78287411abbe0fa1b53ad89e8",
+    "downloadUrl": "https://lh3.googleusercontent.com/aida/AOfcidWoy1xz1w4Rqop_upqQCg-khtWihebviOBrYjyweyeS-Y4iE7NaKnECtutLms1xaB8lda5lsHejywNEVrYWx81NOkMZpggdKB2tiQmVlOcNDZg6EtwdhI8XvYWEqpqkrdBoLqkxzn5NTanbtCfuOwgQPdKKTvVwJrx8AOFUrsopwd9386sKlGcAHN_nFELNgVApigCJwIotN3-bdsgZ0NTcUYeIi48bf2-ByshbzZ1CH4Vww0XfxF6WrA"
+  },
+  "htmlCode": {
+    "name": "projects/227881178959702213/files/64255e57df554dbd9ee70ca56afde47b",
+    "downloadUrl": "https://contribution.usercontent.google.com/download?c=CgthaWRhX2NvZGVmeBJ6Eh1hcHBfY29tcGFuaW9uX2dlbmVyYXRlZF9maWxlcxpZCiVodG1sX2FmYzUxNGYwYzliMTRkMjE4NWJlNWY4ZmVlMjlkNzQ3EgsSBxD68qm3mwcYAZIBIgoKcHJvamVjdF9pZBIUQhIyMjc4ODExNzg5NTk3MDIyMTM&filename=&opi=89354086",
+    "mimeType": "text/html"
+  },
+  "id": "331d9f472170486c9a5ef05ec04fcf02",
+  "generatedBy": "figaro_agent",
+  "width": "2560",
+  "height": "2282",
+  "title": "Create New Invoice",
+  "prompt": "Title: Create New Invoice\nContext: A sleek and modern desktop invoice generator application for freelancers and small businesses.\nDescription of the screen: A sophisticated invoice creation screen. The interface looks like a digital paper document. It includes sections for 'Bill To' (client dropdown), 'Invoice Number', 'Date', and 'Due Date'. An interactive table allows users to add line items with descriptions, quantities, and rates. The subtotal, tax, and total are automatically calculated at the bottom. A side panel provides 'Preview' and 'Send Invoice' options. The design is clean, professional, and focuses on high-quality typography.\nPlatform: web\nForm factor: desktop",
+  "name": "projects/227881178959702213/screens/331d9f472170486c9a5ef05ec04fcf02",
+  "theme": {
+    "colorMode": "DARK",
+    "font": "INTER",
+    "roundness": "ROUND_EIGHT",
+    "customColor": "#2b8cee",
+    "saturation": 3
+  },
+  "deviceType": "DESKTOP",
+  "screenType": "DESIGN",
+  "screenMetadata": {
+    "agentType": "PRO_AGENT",
+    "status": "COMPLETE"
+  }
+}
